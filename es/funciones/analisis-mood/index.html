@@ -4,31 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Análisis del mood de la música de tu móvil | Music-Mood</title>
-<meta name="description" content="Cómo Music-Mood detecta el mood de cada canción: tempo, tonalidad, energía y un modelo de IA en el propio móvil.">
+<meta name="description" content="Cómo Music-Mood detecta el mood de cada canción: valencia, arousal, BPM, tonalidad y un modelo de IA que funciona en el móvil.">
 <link rel="canonical" href="https://lucatrombetta090-sys.github.io/es/funciones/analisis-mood/">
 <link rel="alternate" hreflang="it" href="https://lucatrombetta090-sys.github.io/it/funzioni/analisi-mood/">
 <link rel="alternate" hreflang="en" href="https://lucatrombetta090-sys.github.io/en/features/mood-analysis/">
 <link rel="alternate" hreflang="es" href="https://lucatrombetta090-sys.github.io/es/funciones/analisis-mood/">
 <link rel="alternate" hreflang="x-default" href="https://lucatrombetta090-sys.github.io/en/features/mood-analysis/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Music-Mood">
 <meta property="og:title" content="Análisis del mood de la música de tu móvil | Music-Mood">
-<meta property="og:description" content="Cómo Music-Mood detecta el mood de cada canción: tempo, tonalidad, energía y un modelo de IA en el propio móvil.">
+<meta property="og:description" content="Cómo Music-Mood detecta el mood de cada canción: valencia, arousal, BPM, tonalidad y un modelo de IA que funciona en el móvil.">
 <meta property="og:url" content="https://lucatrombetta090-sys.github.io/es/funciones/analisis-mood/">
 <meta property="og:image" content="https://lucatrombetta090-sys.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6c3ce0">
 <link rel="icon" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
 <link rel="stylesheet" href="/assets/style.css">
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Music-Mood", "item": "https://lucatrombetta090-sys.github.io/es/"}, {"@type": "ListItem", "position": 2, "name": "Todas las funciones", "item": "https://lucatrombetta090-sys.github.io/es/funciones/"}, {"@type": "ListItem", "position": 3, "name": "Análisis de moods", "item": "https://lucatrombetta090-sys.github.io/es/funciones/analisis-mood/"}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand" href="/es/">🎧 Music-Mood</a>
-<nav><a href="/es/funciones/">Funciones</a><a href="/es/faq/">FAQ</a><a href="/es/blog/">Blog</a></nav>
+<a class="brand" href="/es/"><img src="/assets/icon.png" alt="" width="28" height="28"> Music-Mood</a>
+<nav><a href="/es/funciones/">Funciones</a><a href="/es/privacidad/">Privacidad</a><a href="/es/faq/">FAQ</a><a href="/es/blog/">Blog</a></nav>
 <div class="lang"><a href="/it/funzioni/analisi-mood/">IT</a> <a href="/en/features/mood-analysis/">EN</a> <a href="/es/funciones/analisis-mood/" aria-current="true">ES</a></div>
 </div></header>
 <main class="wrap">
-<p><a href="/es/funciones/">← Todas las funciones</a></p><article><h1>Análisis de moods</h1><p>Music-Mood analiza las canciones guardadas en tu móvil y asigna a cada una uno de los 9 moods. Mide características como el tempo (BPM), la tonalidad, la energía y lo positivo que es el sonido, y las combina con un modelo de inteligencia artificial que reconoce sonidos.</p><p>El análisis se hace en el dispositivo. Si un resultado no te convence puedes cambiar el mood a mano, y la app te explica por qué lo eligió.</p><p>En la Biblioteca filtras por mood tocando un emoji, incluso dos a la vez: Festivo + Positivo muestra solo las canciones que tienen ambos.</p></article>
+<p class="crumb"><a href="/es/funciones/">← Todas las funciones</a></p><article><h1>Análisis de moods</h1><p>Music-Mood analiza las canciones guardadas en tu móvil y asigna a cada una uno de los 10 moods, con un mood secundario cuando la canción tiene dos cercanos. El análisis se hace por completo en el dispositivo: los archivos de audio nunca se envían fuera.</p><h2>Valencia y arousal</h2><p>Cada canción se lee con dos medidas: la <strong>valencia</strong> (lo positiva u oscura que suena) y el <strong>arousal</strong> (lo tranquila o intensa que es). La BubbleMap las usa para situar las canciones en un espacio emocional continuo.</p><h2>Un motor híbrido</h2><ul><li><strong>YAMNet</strong>, una red neuronal que reconoce 521 clases de sonidos, para la clasificación avanzada</li><li><strong>DSP local</strong> para BPM, tonalidad, valencia y arousal</li><li><strong>reglas musicales</strong> para los casos difíciles: las canciones dance no acaban en moods tranquilos y las baladas lentas no se leen como enérgicas</li><li><strong>etiquetas de MusicBrainz</strong> como segunda opinión opcional</li><li><strong>calibración</strong> para adaptar el modelo a tu biblioteca</li></ul><h2>¿Por qué este mood?</h2><p>Mantén pulsada una canción y elige <em>¿Por qué este mood?</em>: ves los 3 primeros moods en porcentaje, los factores de audio que más han pesado, la posición en la BubbleMap y el efecto de las etiquetas.</p><h2>Decides tú</h2><p>Si un resultado no te convence, cambia el mood: <strong>el mood que eliges siempre tiene prioridad</strong> en estadísticas, perfil y playlists. Cuando el motor mejora, la app propone volver a analizar la biblioteca y tus correcciones se mantienen.</p><p><a href="https://lucatrombetta090-sys.github.io/Music-Mood/GUIDE">Lee la guía completa →</a></p></article>
 <p class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=dev.lucatrombetta.musicmood&hl=es&referrer=utm_source%3Dsito%26utm_medium%3Dweb%26utm_campaign%3Dmood" rel="noopener">▶ Descárgala gratis en Google Play</a></p>
 </main>
-<footer><div class="wrap"><p>Music-Mood es una app independiente para Android. © 2026 Luca Trombetta</p></div></footer>
+<footer><div class="wrap"><p>Music-Mood es una app independiente para Android, desarrollada por Luca Trombetta. Sin anuncios ni suscripción.</p><p><a href="/es/privacidad/">Privacidad</a> · <a href="https://lucatrombetta090-sys.github.io/Music-Mood/PRIVACY_POLICY">Política de privacidad completa</a> · <a href="https://lucatrombetta090-sys.github.io/Music-Mood/GUIDE">Lee la guía completa</a> · © 2026 Luca Trombetta</p></div></footer>
 </body></html>

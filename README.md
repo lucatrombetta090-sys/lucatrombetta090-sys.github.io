@@ -1,10 +1,7 @@
 # SITO MUSIC-MOOD (GITHUB PAGES)
 
-1. Crea un repository **pubblico** chiamato `lucatrombetta090-sys.github.io`.
-2. Carica tutto il contenuto di questa cartella nella radice del repo (incluso `.nojekyll`).
-3. Settings → Pages → Source: "Deploy from a branch", branch `main`, cartella `/ (root)`.
-4. Aggiungi in `assets/`: `icon.png` (512×512) e `og-image.png` (1200×630).
-5. Google Search Console: aggiungi la proprietà, verifica e invia `sitemap.xml`.
+Sito pubblicato su https://lucatrombetta090-sys.github.io/ (repo `lucatrombetta090-sys.github.io`).
 
-Se usi un dominio tuo: aggiungi un file `CNAME` con il dominio e sostituisci
-`https://lucatrombetta090-sys.github.io` in tutti i file (canonical, hreflang, sitemap, robots).
+Aggiornamento: carica tutto il contenuto sovrascrivendo i file esistenti.
+NON cancellare: `assets/icon.png`, `assets/og-image.png` e il file `google....html` di verifica di Search Console.
+Privacy Policy e Guida restano nel repo `Music-Mood` (link invariati).
