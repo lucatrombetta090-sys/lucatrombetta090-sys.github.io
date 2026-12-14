@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucatrombetta090-sys.github.io/sitemap.xml
