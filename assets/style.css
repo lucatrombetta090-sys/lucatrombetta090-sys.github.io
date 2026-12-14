@@ -1,5 +1,5 @@
-:root{--bg:#fff;--fg:#1d1b26;--mut:#5d5a6b;--card:#f4f1fb;--acc:#6c3ce0;--acc2:#e0457b}
-@media(prefers-color-scheme:dark){:root{--bg:#121019;--fg:#eeeaf7;--mut:#a9a4bb;--card:#1e1a2b;--acc:#a37bff;--acc2:#ff6fa3}}
+:root{--bg:#fff;--fg:#1d1b26;--mut:#5d5a6b;--card:#f4f1fb;--acc:#6c3ce0;--acc2:#b0245c}
+@media(prefers-color-scheme:dark){:root{--bg:#121019;--fg:#eeeaf7;--mut:#a9a4bb;--card:#1e1a2b;--acc:#a37bff;--acc2:#ff6fa3;--btn1:#5b2fc9;--btn2:#a01f53}}
 *{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}a{color:var(--acc)}img{max-width:100%}
 .top{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--card);z-index:5}
@@ -8,18 +8,21 @@ nav{display:flex;gap:16px;flex-wrap:wrap}nav a,.lang a{text-decoration:none;colo
 .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center;padding:44px 0}
 .badge{display:inline-block;background:var(--card);color:var(--acc);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin:0}
 h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:.3em 0}.lead{font-size:19px;color:var(--mut)}h2{font-size:clamp(22px,3vw,30px)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--btn1,var(--acc)),var(--btn2,var(--acc2)));color:#fff;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none}
 .btn.ghost{background:var(--card);color:var(--acc)}
 .phone{justify-self:center;width:250px;height:480px;border-radius:38px;background:#0d0b14;padding:12px;box-shadow:0 20px 50px #6c3ce055}
 .screen{height:100%;border-radius:28px;background:linear-gradient(160deg,#f2745f,#c64bd8 55%,#3aa8f5);padding:20px;overflow:hidden;text-align:center}.screen img{border-radius:18px;margin:6px auto 14px;display:block}
-.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.chips li{background:#ffffff2e;color:#fff;border-radius:999px;padding:5px 10px;font-size:13px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.chips li{background:#1d1b26b3;color:#fff;border-radius:999px;padding:5px 10px;font-size:13px}
 section{padding:22px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .card{background:var(--card);border-radius:18px;padding:18px}.card h3{margin:.2em 0}.card p{color:var(--mut);margin:.3em 0}.ic{font-size:30px}
-.num{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-weight:800;display:grid;place-items:center}
+.num{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--btn1,var(--acc)),var(--btn2,var(--acc2)));color:#fff;font-weight:800;display:grid;place-items:center}
 .card.link{text-decoration:none;color:var(--fg);display:block}.card.link span{color:var(--acc);font-weight:600}
 .moods{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.mood{background:var(--card);border-radius:16px;padding:14px;display:flex;flex-direction:column}.mood span{font-size:28px}.mood small{color:var(--mut)}
 .news ul{columns:2;column-gap:32px}.news li{margin:.3em 0}
 article{max-width:760px}article li{margin:.35em 0}.crumb{margin-top:24px}
 details{background:var(--card);border-radius:14px;padding:14px 18px;margin:10px 0}summary{font-weight:700;cursor:pointer}
 .cta{padding:24px 0}footer{border-top:1px solid var(--card);color:var(--mut);font-size:14px;margin-top:32px;padding:8px 0}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--acc);color:#fff;padding:10px 16px;border-radius:10px;z-index:10}.skip:focus{left:12px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.phone{display:none}.news ul{columns:1}}
