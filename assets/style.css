@@ -19,10 +19,15 @@ section{padding:22px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,
 .card{background:var(--card);border-radius:18px;padding:18px}.card h3{margin:.2em 0}.card p{color:var(--mut);margin:.3em 0}.ic{font-size:30px}
 .num{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--btn1),var(--btn2));color:#fff;font-weight:800;display:grid;place-items:center}
 .card.link{text-decoration:none;color:var(--fg);display:block}.card.link span{color:var(--acc);font-weight:600}
-.moods{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.mood{background:var(--card);border-radius:16px;padding:14px;display:flex;flex-direction:column}.mood span{font-size:28px}.mood small{color:var(--mut)}
+.moods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.mood{background:var(--card);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:6px}.mood span{font-size:38px;line-height:1.1}.mood b{font-size:19px}.mood small{color:var(--mut);font-size:15px;line-height:1.5}
 .news ul{columns:2;column-gap:32px}.news li{margin:.3em 0}
 article{max-width:760px}article li{margin:.35em 0}.crumb{margin-top:24px}
 details{background:var(--card);border-radius:14px;padding:14px 18px;margin:10px 0}summary{font-weight:700;cursor:pointer}
 .cta{padding:24px 0}footer{border-top:1px solid var(--card);color:var(--mut);font-size:14px;margin-top:32px;padding:8px 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.phone{display:none}.news ul{columns:1}}
+.shots{display:flex;gap:14px;justify-content:center;align-items:flex-start}.shots img{width:min(220px,44vw);height:auto;border-radius:26px;box-shadow:0 20px 50px #6c3ce055}.shots img+img{margin-top:40px}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px}.gallery figure{flex:0 0 200px;margin:0;scroll-snap-align:start;text-align:center}.gallery img{width:100%;height:auto;border-radius:20px;box-shadow:0 8px 22px #0003}.gallery figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.auto{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.auto img{width:100%;height:auto;border-radius:14px}
+.faq details p{margin:.6em 0 0;color:var(--mut)}
+.social{display:flex;gap:10px;flex-wrap:wrap}.social a{padding:6px 14px;border:1px solid var(--acc);border-radius:999px;text-decoration:none;font-weight:600}
